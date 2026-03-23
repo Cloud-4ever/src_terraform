@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Frontend
+ecommerce-app-frontend/frontend/node_modules/
+ecommerce-app-frontend/frontend/dist/
+
+# Backend
+ecommerce-app-spring/api-server-spring/target/
+ecommerce-app-spring/api-server-spring/.mvn/wrapper/maven-wrapper.jar
+
+# Local runtime data
+ecommerce-app-spring/api-server-spring/data/
+*.mv.db
+*.trace.db
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+ecommerce-app-spring/api-server-spring/src/main/resources/application-prod.yml
+
